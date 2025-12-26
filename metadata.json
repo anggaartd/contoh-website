@@ -1,0 +1,7 @@
+{
+  "name": "Dimsum Bakar Maestro",
+  "description": "A premium landing page and admin dashboard for a Grilled Dimsum business, featuring product management and elegant food presentation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
