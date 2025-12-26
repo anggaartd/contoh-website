@@ -40,7 +40,7 @@ const LandingPage: React.FC<LandingPageProps> = ({
       `\n\nTotal: Rp ${totalPrice.toLocaleString('id-ID')}\n\nMohon diproses ya, terima kasih!`;
 
     const encodedMessage = encodeURIComponent(message);
-    const whatsappUrl = `https://wa.me/628123456789?text=${encodedMessage}`;
+    const whatsappUrl = `https://wa.me/62857037434029?text=${encodedMessage}`;
     
     window.open(whatsappUrl, '_blank');
   };
