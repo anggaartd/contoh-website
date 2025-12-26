@@ -9,4 +9,8 @@ export interface Product {
   isAvailable: boolean;
 }
 
+export interface CartItem extends Product {
+  quantity: number;
+}
+
 export type ViewState = 'home' | 'admin';
